@@ -106,3 +106,18 @@ body.coll .split.col .intro{top:24px}
 .watch[open] summary::before{transform:rotate(90deg)}
 .watch video{display:block;width:100%;max-width:360px;aspect-ratio:9/16;background:#0d0c0a;margin:4px 0 20px}
 .foot .tt{color:var(--ember);text-decoration:none;font-size:16px}.foot .tt:hover{text-decoration:underline}
+/* Book */
+.book .cover{margin:0}.book .cover img{display:block;width:100%;max-width:380px;height:auto;box-shadow:0 24px 50px -18px rgba(0,0,0,.55),0 2px 0 rgba(0,0,0,.2)}
+.btn.buy{background:var(--ink);color:var(--bg);border-color:var(--ink)}.btn.buy:hover{background:var(--ember);border-color:var(--ember);color:#fff}
+@media(min-width:960px){.book.split{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}}
+.excerpts{margin-top:56px;border-top:1px solid var(--rule);padding-top:8px}
+.bookcard{display:flex;gap:18px;align-items:flex-start}.bookcard .thumb img{display:block;width:84px;height:auto;box-shadow:0 10px 20px -10px rgba(0,0,0,.5)}
+.bookcard .buylink{font-size:16px;color:var(--ember)}
+/* Book pull quotes */
+.pqs{display:grid;gap:0;margin-top:8px}
+@media(min-width:960px){.pqs{grid-template-columns:1fr 1fr;gap:0 56px}}
+.pq{margin:0;padding:30px 0;border-bottom:1px solid var(--rule);position:relative}
+.pq blockquote{margin:0;font-size:clamp(24px,2.6vw,32px);line-height:1.25;font-weight:500;text-wrap:balance;padding-left:30px;position:relative}
+.pq blockquote::before{content:"\201C";position:absolute;left:0;top:-6px;font-size:48px;color:#b08d4a;line-height:1}
+.pq figcaption{margin-top:12px;padding-left:30px}
+.closer{font-size:22px;font-style:italic;margin:40px 0 14px;max-width:30em}
