@@ -1,0 +1,58 @@
+/*
+VOICE: testimony, restrained, a bound book more than a website
+IDEA: a field-worn hardcover set in a quiet print shop: bone paper, ink, one ember rule
+PICTURE: dawn breaking over a low horizon, carried in the footer on every page
+COLOUR and TYPE: bone paper, ink, ember accent; EB Garamond for text, IBM Plex Mono for metadata only
+LAYOUT: single column, 36em measure, generous air, nothing competes with the poem
+*/
+:root{color-scheme:light dark;
+  --bg:light-dark(#f3eee4,#14130f);--ink:light-dark(#1c1b19,#e9e2d4);--soft:light-dark(#6b6660,#a39b8e);
+  --ember:light-dark(#a8452a,#d0663f);--rule:light-dark(#d8cfbf,#2e2b25);--ground:light-dark(#f3eee4,#14130f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--ember);text-underline-offset:3px}
+a:hover{color:var(--ember)}
+a:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.meta{font:12.5px/1.4 "IBM Plex Mono",ui-monospace,monospace;color:var(--soft);letter-spacing:.02em}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:baseline;
+  max-width:44rem;margin:0 auto;padding:22px max(5vw,18px) 0}
+.mark{font-size:17px;font-weight:600;text-decoration:none}
+.top nav{display:flex;gap:20px;font-size:16px}
+.top nav a{text-decoration:none;color:var(--soft)}
+main{max-width:44rem;margin:0 auto;padding:clamp(36px,7vw,84px) max(5vw,18px) 40px}
+h1{font-size:clamp(34px,6vw,50px);line-height:1.05;font-weight:500;margin:.15em 0 0;text-wrap:balance}
+h2{font-size:24px;font-weight:500;margin:2.2em 0 .6em;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+hr.ember{width:56px;height:2px;border:0;background:var(--ember);margin:22px 0 28px}
+.kick{margin:0}.kick a{color:var(--soft)}
+.lede{font-size:21px;line-height:1.5;max-width:34em}
+.new{margin-top:40px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.new a{font-size:28px;font-weight:500;text-decoration:none}.new p{margin:.3em 0}
+.clist,.list{list-style:none;padding:0;margin:0}
+.clist li{border-top:1px solid var(--rule)}.clist li:last-child{border-bottom:1px solid var(--rule)}
+.clist a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:18px 0;text-decoration:none}
+.cname{font-size:23px;font-weight:500}.cdesc{grid-column:1/-1;color:var(--soft);font-size:17px}
+.clist a:hover .cname{color:var(--ember)}
+.list{counter-reset:n}
+.list li{counter-increment:n;display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--rule);font-size:20px}
+.list li::before{content:counter(n);font:12.5px "IBM Plex Mono",monospace;color:var(--soft);width:1.6em;flex:none}
+.list a{text-decoration:none}
+.btn{display:inline-block;margin:6px 10px 6px 0;padding:11px 18px;min-height:44px;border:1px solid var(--ink);text-decoration:none;font-size:17px}
+.btn:hover{border-color:var(--ember);color:var(--ember)}.btn.ghost{border-color:var(--rule)}
+.poem h1{margin-top:.2em}
+.stanza{margin:0 0 1.25em;font-size:19px;line-height:1.62}
+.sig{text-align:right;font-style:italic;color:var(--soft);margin-top:2em}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px;padding-top:20px;border-top:1px solid var(--rule)}
+.pn a{text-decoration:none;font-size:18px;display:flex;flex-direction:column;gap:2px}.pn .r{text-align:right}
+footer{margin-top:40px}
+.sun{display:block;width:100%;height:clamp(90px,14vw,180px)}
+.foot{background:var(--ground);text-align:center;padding:4px 18px 40px;color:var(--soft)}
+.foot p{margin:.2em 0;font-size:16px}.zf{color:#b08d4a;font-weight:600;font-size:22px;letter-spacing:.06em}
+@media(max-width:600px){body{font-size:17px}.stanza{font-size:18px}.lede{font-size:19px}.pn{grid-template-columns:1fr}.pn .r{text-align:left}}
+@media(prefers-reduced-motion:no-preference){.poem,.intro,.hero{animation:rise .6s ease-out both}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.teaser{display:block;color:var(--soft);font-size:16px;margin-top:2px}
+.list li{flex-wrap:nowrap}.list li>a{display:block}
+.list li{align-items:flex-start}
+.ded{margin:44px 0 0;padding:24px 0 8px;font-style:italic;font-size:19px}.ded p{margin:.5em 0;max-width:34em}.ded .meta{font-style:normal}
