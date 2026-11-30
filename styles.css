@@ -56,3 +56,18 @@ footer{margin-top:40px}
 .list li{flex-wrap:nowrap}.list li>a{display:block}
 .list li{align-items:flex-start}
 .ded{margin:44px 0 0;padding:24px 0 8px;font-style:italic;font-size:19px}.ded p{margin:.5em 0;max-width:34em}.ded .meta{font-style:normal}
+/* Wide layout for home and collection pages; poems keep the reading measure */
+body.wide main,body.wide .top{max-width:76rem}
+body.narrow main,body.narrow .top{max-width:44rem}
+@media(min-width:960px){
+  h1.big{font-size:clamp(52px,5.4vw,76px)}
+  .split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:72px;align-items:start}
+  .split .side{padding-top:36px}.split .side .new:first-child{margin-top:0}
+  .split.col{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+  .split.col .intro{position:sticky;top:40px}
+  .split.col .toc h2:first-child{margin-top:0}
+  .clist{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 40px}
+  .clist li:last-child{border-bottom:0}.clist li{border-bottom:0}
+  .ded{columns:2;column-gap:56px;max-width:none}.ded p{break-inside:avoid}.ded .meta{column-span:all}
+}
+.side .new{margin-top:0}.side .new+.new{border-top:0}
