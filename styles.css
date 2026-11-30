@@ -105,3 +105,4 @@ body.coll .split.col .intro{top:24px}
 .watch summary::before{content:"";width:0;height:0;border-left:11px solid var(--ember);border-top:7px solid transparent;border-bottom:7px solid transparent}
 .watch[open] summary::before{transform:rotate(90deg)}
 .watch video{display:block;width:100%;max-width:360px;aspect-ratio:9/16;background:#0d0c0a;margin:4px 0 20px}
+.foot .tt{color:var(--ember);text-decoration:none;font-size:16px}.foot .tt:hover{text-decoration:underline}
