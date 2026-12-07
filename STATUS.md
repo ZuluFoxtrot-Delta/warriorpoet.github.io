@@ -4,12 +4,14 @@ Source of truth for site state. Claude reads this first. Update it with every pu
 NOTE: this repo is public. Nothing private goes in this file.
 
 ## Live
-- Version: v25 (pushed 2026-12-01)
+- Version: v26 (built 2026-12-07)
 - Hosting: GitHub Pages, this repo, branch main. Static build (Python generated). Not Astro.
 - Domain: Namecheap. Apex A to GitHub Pages, www CNAME to zulufoxtrot-delta.github.io.
 - Mail: zfox@ address via Namecheap forwarding.
-- Content: 253 poem pages, 20 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
-- Audit 2026-12-01: zero hits for daughter's name in html/json/xml; zero em dashes in html.
+- Content: 266 poem pages, 20 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
+- Audit 2026-12-07 (v26): zero hits for daughter's name or nickname in html/json/xml/md; zero em dashes in html; internal links checked.
+- Analytics: GoatCounter (warriorpoet.goatcounter.com), script on every page since v26. No cookies.
+- Audio: /audio/head-and-heart.m4a (song recording, owner's permanent home for it).
 
 ## Doctrine (STAND-TO)
 Ink, bone paper, ember. EB Garamond, IBM Plex Mono metadata. Single column. Sunrise footer.
@@ -20,12 +22,13 @@ Private material stays in the private archive, never in this repo.
 Claude Code in this clone (C:\Users\zacfox\Code\warriorpoet.github.io). Remote Control from phone. Owner approves every commit and push.
 
 ## Waiting on Zac
-Tracked in the ZFox Decision Queue sheet (S-01 to S-13).
+Tracked in the ZFox Decision Queue sheet. Open site items: S-07 batch 3, S-10 newsletter, S-12 darkened-face art (which two pieces).
 
 ## Next build
-Batch 3 (am, top level, Publications, 6 Buddhist 2025) is PAUSED until S-01 to S-06 are cleared.
+S-01 to S-06 cleared 2026-12-06. Batch 3 (am, top level, Publications, 6 Buddhist 2025) is the owner's call (S-07).
 
 ## Version log
+- v26 2026-12-07: 13 new pieces (It's Not Safe Here, To My Heart and Soul, The Fifth Reading, September Before I Knew, The Woman Who Walks In Later, Ever Had a Nightmare?, The Summit Is Just a Resting Place, The Stone and the River, Pay Backs, When Words Starve, Soccer Ball, The Last Man I Left Behind, Head and Heart with audio). GoatCounter on all pages. Nickname removed from Letters You Can Use and Can We Build a Fort Today (now Kiddo). Fixed broken PTSD link (file renamed ptsd.html).
 - v25 2026-12-01 (fill in)
 - v24 2026-12-01 (fill in)
 - v23 batch 4: corpus v2 + 2026 rewrites
