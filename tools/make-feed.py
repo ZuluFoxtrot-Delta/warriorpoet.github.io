@@ -47,6 +47,9 @@ def add_dates():
             hist = git('log', '--follow', '--diff-filter=A', '--format=%aI', '--', rel).strip().splitlines()
             if hist:
                 dates[rel] = hist[-1].strip()
+            else:
+                # not committed yet: it goes live with this build
+                dates[rel] = datetime.now().astimezone().replace(microsecond=0).isoformat()
     return dates
 
 

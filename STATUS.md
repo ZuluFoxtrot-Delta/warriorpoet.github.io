@@ -4,19 +4,20 @@ Source of truth for site state. Claude reads this first. Update it with every pu
 NOTE: this repo is public. Nothing private goes in this file.
 
 ## Live
-- Version: v30 (built 2026-12-19)
+- Version: v31 (built 2026-12-19)
 - Hosting: GitHub Pages, this repo, branch main. Static build (Python generated). Not Astro.
 - Domain: Namecheap. Apex A to GitHub Pages, www CNAME to zulufoxtrot-delta.github.io.
 - Mail: zfox@ address via Namecheap forwarding.
-- Content: 266 poem pages, 20 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
+- Content: 283 poem pages (281 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
 - Audit 2026-12-07 (v26): zero hits for daughter's name or nickname in html/json/xml/md; zero em dashes in html; internal links checked.
+- Audit 2026-12-19 (v31): 17 new poem pages and The Code I Left You collection; zero em or en dashes in changed files; zero hits for daughter's name or nickname; every internal link resolves; search.json valid with 281 unique entries; sitemap and feed.xml valid, feed 281 items; no poem on og/default.png. To My Heart and Soul page untouched, cross-listed only.
 - Audit 2026-12-19 (v30): one CSS rule changed; zero em or en dashes; no poem text touched.
 - Audit 2026-12-19 (v29): zero em or en dashes in changed html and md; hero markup intact; no poem text touched.
 - Audit 2026-12-19 (v28): share cards built for the 13 v26 pieces, no poem left on og/default.png; feed.xml valid RSS 2.0 with 264 items; zero em or en dashes in changed html, xml, md; no poem text touched.
 - Audit 2026-12-19 (v27): zero em or en dashes in changed html, css and json; search index valid JSON, 264 unique entries; internal collection links unchanged; no poem files touched; no new prose, existing strings moved only.
 - Analytics: GoatCounter (warriorpoet.goatcounter.com), script on every page since v26. No cookies.
 - Audio: /audio/head-and-heart.m4a (song recording, owner's permanent home for it).
-- Feed: /feed.xml (RSS 2.0, all 264 pieces, newest first). Link on Start Here, auto-discovery on the home page.
+- Feed: /feed.xml (RSS 2.0, all 281 pieces, newest first). Link on Start Here, auto-discovery on the home page.
 - Tools: tools/make-cards.py (share cards) and tools/make-feed.py (feed), both required before push.
 
 ## Doctrine (STAND-TO)
@@ -28,12 +29,13 @@ Private material stays in the private archive, never in this repo.
 Claude Code in this clone (C:\Users\zacfox\Code\warriorpoet.github.io). Remote Control from phone. Owner approves every commit and push.
 
 ## Waiting on Zac
-Tracked in the ZFox Decision Queue sheet. Open site items: S-07 batch 3, S-10 newsletter, S-12 darkened-face art (which two pieces).
+Tracked in the ZFox Decision Queue sheet. Open site items: S-10 newsletter, S-12 darkened-face art (which two pieces).
 
 ## Next build
-S-01 to S-06 cleared 2026-12-06. Batch 3 (am, top level, Publications, 6 Buddhist 2025) is the owner's call (S-07).
+S-01 to S-06 cleared 2026-12-06. S-07 cleared 2026-12-19: batch 3 and the Volume III items went in together as The Code I Left You (v31).
 
 ## Version log
+- v31 2026-12-19: New collection The Code I Left You (batch 3 and Volume III together), 18 pieces in five parts. 17 new poem pages with share cards; To My Heart and Soul cross-listed from Fatherhood. Added first under Fatherhood and in the Newest box on the home page, search, sitemap, feed. Fixed tools/make-cards.py so short labels keep normal letter spacing (WAR had been spread wide) and rebuilt the 13 v28 cards. tools/make-feed.py now includes pages not yet committed.
 - v30 2026-12-19: Hero gets real top padding so the title no longer rides up into the nav on shorter windows. The removed count line had been acting as the spacer.
 - v29 2026-12-19: Removed the piece and collection count line from the home page hero. The title and tagline now open the page. Count was also one high (265 shown, 264 real pages).
 - v28 2026-12-19: Share cards for the 13 v26 pieces, each poem page repointed at its own card. New RSS feed at feed.xml covering all 264 pieces, linked from Start Here with auto-discovery on the home page. Added tools/make-cards.py and tools/make-feed.py, and a CLAUDE.md rule requiring both before push.
