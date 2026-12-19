@@ -34,6 +34,8 @@ hr.ember{width:56px;height:2px;border:0;background:var(--ember);margin:22px 0 28
 .clist a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:18px 0;text-decoration:none}
 .cname{font-size:23px;font-weight:500}.cdesc{grid-column:1/-1;color:var(--soft);font-size:17px}
 .clist a:hover .cname{color:var(--ember)}
+.cgroup+.cgroup{margin-top:34px}
+.cgroup-h{text-transform:uppercase;letter-spacing:.14em;margin:0 0 2px;font-weight:400}
 .list{counter-reset:n}
 .list li{counter-increment:n;display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--rule);font-size:20px}
 .list li::before{content:counter(n);font:12.5px "IBM Plex Mono",monospace;color:var(--soft);width:1.6em;flex:none}
