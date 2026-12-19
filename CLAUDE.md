@@ -20,5 +20,8 @@ Ink, bone paper, ember accent. EB Garamond body, IBM Plex Mono metadata. Single 
 - I approve every commit and every push. Show the diff first.
 - Poem edits: change as little as possible, keep my cadence, reprint the whole poem.
 - New pages go in sitemap.xml and search.json in the same commit.
+- Every poem ships with its own share card and a feed entry. Before push, run
+  python3 tools/make-cards.py and python3 tools/make-feed.py. A batch is not done
+  until both report clean. Never ship a poem still pointing at og/default.png.
 - Never claim something is live until the push succeeded and the page loads.
 - Keep replies short. Field notebook, not consultant.
