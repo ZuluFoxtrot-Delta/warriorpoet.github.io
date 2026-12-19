@@ -4,12 +4,13 @@ Source of truth for site state. Claude reads this first. Update it with every pu
 NOTE: this repo is public. Nothing private goes in this file.
 
 ## Live
-- Version: v28 (built 2026-12-19)
+- Version: v29 (built 2026-12-19)
 - Hosting: GitHub Pages, this repo, branch main. Static build (Python generated). Not Astro.
 - Domain: Namecheap. Apex A to GitHub Pages, www CNAME to zulufoxtrot-delta.github.io.
 - Mail: zfox@ address via Namecheap forwarding.
 - Content: 266 poem pages, 20 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
 - Audit 2026-12-07 (v26): zero hits for daughter's name or nickname in html/json/xml/md; zero em dashes in html; internal links checked.
+- Audit 2026-12-19 (v29): zero em or en dashes in changed html and md; hero markup intact; no poem text touched.
 - Audit 2026-12-19 (v28): share cards built for the 13 v26 pieces, no poem left on og/default.png; feed.xml valid RSS 2.0 with 264 items; zero em or en dashes in changed html, xml, md; no poem text touched.
 - Audit 2026-12-19 (v27): zero em or en dashes in changed html, css and json; search index valid JSON, 264 unique entries; internal collection links unchanged; no poem files touched; no new prose, existing strings moved only.
 - Analytics: GoatCounter (warriorpoet.goatcounter.com), script on every page since v26. No cookies.
@@ -32,6 +33,7 @@ Tracked in the ZFox Decision Queue sheet. Open site items: S-07 batch 3, S-10 ne
 S-01 to S-06 cleared 2026-12-06. Batch 3 (am, top level, Publications, 6 Buddhist 2025) is the owner's call (S-07).
 
 ## Version log
+- v29 2026-12-19: Removed the piece and collection count line from the home page hero. The title and tagline now open the page. Count was also one high (265 shown, 264 real pages).
 - v28 2026-12-19: Share cards for the 13 v26 pieces, each poem page repointed at its own card. New RSS feed at feed.xml covering all 264 pieces, linked from Start Here with auto-discovery on the home page. Added tools/make-cards.py and tools/make-feed.py, and a CLAUDE.md rule requiring both before push.
 - v27 2026-12-19: Home page collections grouped into six sections (The War, The Night, Fatherhood, The Inner Work, Doctrine and Prose, Recent Work). Volume labels removed from Still Here, Scars With a Pulse, and The War That Would Not Sleep. No poem text changed. Removed duplicate search index entry for The Man Who Made It Home.
 - v26 2026-12-07: 13 new pieces (It's Not Safe Here, To My Heart and Soul, The Fifth Reading, September Before I Knew, The Woman Who Walks In Later, Ever Had a Nightmare?, The Summit Is Just a Resting Place, The Stone and the River, Pay Backs, When Words Starve, Soccer Ball, The Last Man I Left Behind, Head and Heart with audio). GoatCounter on all pages. Nickname removed from Letters You Can Use and Can We Build a Fort Today (now Kiddo). Fixed broken PTSD link (file renamed ptsd.html).
