@@ -20,7 +20,7 @@ a:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
   max-width:44rem;margin:0 auto;padding:22px max(5vw,18px) 0}
 .mark{font-size:17px;font-weight:600;text-decoration:none}
 .top nav{display:flex;gap:20px;font-size:16px}
-.top nav a{text-decoration:none;color:var(--soft)}
+.top nav a{text-decoration:none;color:var(--soft);white-space:nowrap}
 main{max-width:44rem;margin:0 auto;padding:clamp(36px,7vw,84px) max(5vw,18px) 40px}
 h1{font-size:clamp(34px,6vw,50px);line-height:1.05;font-weight:500;margin:.15em 0 0;text-wrap:balance}
 h2{font-size:24px;font-weight:500;margin:2.2em 0 .6em;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
@@ -51,7 +51,7 @@ footer{margin-top:40px}
 .sun{display:block;width:100%;height:clamp(90px,14vw,180px)}
 .foot{background:var(--ground);text-align:center;padding:4px 18px 40px;color:var(--soft)}
 .foot p{margin:.2em 0;font-size:16px}.zf{color:#b08d4a;font-weight:600;font-size:22px;letter-spacing:.06em}
-@media(max-width:600px){body{font-size:17px}.stanza{font-size:18px}.lede{font-size:19px}.pn{grid-template-columns:1fr}.pn .r{text-align:left}}
+@media(max-width:600px){body{font-size:17px}.top nav{display:grid;grid-template-columns:repeat(3,max-content);gap:6px 22px;font-size:15px}.stanza{font-size:18px}.lede{font-size:19px}.pn{grid-template-columns:1fr}.pn .r{text-align:left}}
 @media(prefers-reduced-motion:no-preference){.poem,.intro,.hero{animation:rise .6s ease-out both}}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .teaser{display:block;color:var(--soft);font-size:16px;margin-top:2px}
