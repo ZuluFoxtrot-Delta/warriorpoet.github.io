@@ -4,12 +4,13 @@ Source of truth for site state. Claude reads this first. Update it with every pu
 NOTE: this repo is public. Nothing private goes in this file.
 
 ## Live
-- Version: v32 (built 2026-12-19)
+- Version: v33 (built 2026-12-19)
 - Hosting: GitHub Pages, this repo, branch main. Static build (Python generated). Not Astro.
 - Domain: Namecheap. Apex A to GitHub Pages, www CNAME to zulufoxtrot-delta.github.io.
 - Mail: zfox@ address via Namecheap forwarding.
 - Content: 283 poem pages (281 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
 - Audit 2026-12-07 (v26): zero hits for daughter's name or nickname in html/json/xml/md; zero em dashes in html; internal links checked.
+- Audit 2026-12-19 (v33): one lede replaced with the owner's text; zero em or en dashes; no poem text touched.
 - Audit 2026-12-19 (v32): one CSS change (header nav only); zero em or en dashes; no poem text touched; checked at 320, 360, 390, 430 and 1280px wide, no label breaks and no sideways scroll.
 - Audit 2026-12-19 (v31): 17 new poem pages and The Code I Left You collection; zero em or en dashes in changed files; zero hits for daughter's name or nickname; every internal link resolves; search.json valid with 281 unique entries; sitemap and feed.xml valid, feed 281 items; no poem on og/default.png. To My Heart and Soul page untouched, cross-listed only.
 - Audit 2026-12-19 (v30): one CSS rule changed; zero em or en dashes; no poem text touched.
@@ -36,6 +37,7 @@ Tracked in the ZFox Decision Queue sheet. Open site items: S-10 newsletter, S-12
 S-01 to S-06 cleared 2026-12-06. S-07 cleared 2026-12-19: batch 3 and the Volume III items went in together as The Code I Left You (v31).
 
 ## Version log
+- v33 2026-12-19: The Code I Left You lede replaced with the owner's own words (three in the morning, daylight, testimony not performance).
 - v32 2026-12-19: Phone menu fix. Nav labels no longer break mid-label (Start Here, The Book). Under 600px the six links sit in a clean three by two grid. Desktop unchanged.
 - v31 2026-12-19: New collection The Code I Left You (batch 3 and Volume III together), 18 pieces in five parts. 17 new poem pages with share cards; To My Heart and Soul cross-listed from Fatherhood. Added first under Fatherhood and in the Newest box on the home page, search, sitemap, feed. Fixed tools/make-cards.py so short labels keep normal letter spacing (WAR had been spread wide) and rebuilt the 13 v28 cards. tools/make-feed.py now includes pages not yet committed.
 - v30 2026-12-19: Hero gets real top padding so the title no longer rides up into the nav on shorter windows. The removed count line had been acting as the spacer.
