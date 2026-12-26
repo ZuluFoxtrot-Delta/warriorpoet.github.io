@@ -4,12 +4,13 @@ Source of truth for site state. Claude reads this first. Update it with every pu
 NOTE: this repo is public. Nothing private goes in this file.
 
 ## Live
-- Version: v34 (built 2026-12-19)
+- Version: v35 (built 2026-12-25)
 - Hosting: GitHub Pages, this repo, branch main. Static build (Python generated). Not Astro.
 - Domain: Namecheap. Apex A to GitHub Pages, www CNAME to zulufoxtrot-delta.github.io.
 - Mail: zfox@ address via Namecheap forwarding.
-- Content: 283 poem pages (281 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
+- Content: 284 poem pages (282 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
 - Audit 2026-12-07 (v26): zero hits for daughter's name or nickname in html/json/xml/md; zero em dashes in html; internal links checked.
+- Audit 2026-12-25 (v35): one new poem page (Stand Down) with its own share card; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 282 unique entries; sitemap and feed.xml valid, feed 282 items; no other poem text touched.
 - Audit 2026-12-19 (v34): one lede revised on owner approval; zero em or en dashes; no poem text touched.
 - Audit 2026-12-19 (v33): one lede replaced with the owner's text; zero em or en dashes; no poem text touched.
 - Audit 2026-12-19 (v32): one CSS change (header nav only); zero em or en dashes; no poem text touched; checked at 320, 360, 390, 430 and 1280px wide, no label breaks and no sideways scroll.
@@ -20,7 +21,7 @@ NOTE: this repo is public. Nothing private goes in this file.
 - Audit 2026-12-19 (v27): zero em or en dashes in changed html, css and json; search index valid JSON, 264 unique entries; internal collection links unchanged; no poem files touched; no new prose, existing strings moved only.
 - Analytics: GoatCounter (warriorpoet.goatcounter.com), script on every page since v26. No cookies.
 - Audio: /audio/head-and-heart.m4a (song recording, owner's permanent home for it).
-- Feed: /feed.xml (RSS 2.0, all 281 pieces, newest first). Link on Start Here, auto-discovery on the home page.
+- Feed: /feed.xml (RSS 2.0, all 282 pieces, newest first). Link on Start Here, auto-discovery on the home page.
 - Tools: tools/make-cards.py (share cards) and tools/make-feed.py (feed), both required before push.
 
 ## Doctrine (STAND-TO)
@@ -38,6 +39,7 @@ Tracked in the ZFox Decision Queue sheet. Open site items: S-10 newsletter, S-12
 S-01 to S-06 cleared 2026-12-06. S-07 cleared 2026-12-19: batch 3 and the Volume III items went in together as The Code I Left You (v31).
 
 ## Version log
+- v35 2026-12-25: Added Stand Down to The Long Campaign (now 28 pieces), last in reading order, with share card. Search, sitemap, feed, and piece counts updated.
 - v34 2026-12-19: The Code I Left You lede revised. "Came" in both halves, "poems" to "these" (the collection includes letters), closing line "This is the code I left you."
 - v33 2026-12-19: The Code I Left You lede replaced with the owner's own words (three in the morning, daylight, testimony not performance).
 - v32 2026-12-19: Phone menu fix. Nav labels no longer break mid-label (Start Here, The Book). Under 600px the six links sit in a clean three by two grid. Desktop unchanged.
