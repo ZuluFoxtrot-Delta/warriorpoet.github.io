@@ -4,12 +4,13 @@ Source of truth for site state. Claude reads this first. Update it with every pu
 NOTE: this repo is public. Nothing private goes in this file.
 
 ## Live
-- Version: v36 (built 2026-12-25)
+- Version: v37 (built 2026-12-25)
 - Hosting: GitHub Pages, this repo, branch main. Static build (Python generated). Not Astro.
 - Domain: Namecheap. Apex A to GitHub Pages, www CNAME to zulufoxtrot-delta.github.io.
 - Mail: zfox@ address via Namecheap forwarding.
-- Content: 288 poem pages (286 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
+- Content: 289 poem pages (287 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
 - Audit 2026-12-07 (v26): zero hits for daughter's name or nickname in html/json/xml/md; zero em dashes in html; internal links checked.
+- Audit 2026-12-25 (v37): one new poem page with its own share card; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 287 unique entries; sitemap and feed.xml valid, feed 287 items; no other poem text touched.
 - Audit 2026-12-25 (v36): four new poem pages, each with its own share card; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 286 unique entries; sitemap and feed.xml valid, feed 286 items; no other poem text touched.
 - Audit 2026-12-25 (v35): one new poem page (Stand Down) with its own share card; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 282 unique entries; sitemap and feed.xml valid, feed 282 items; no other poem text touched.
 - Audit 2026-12-19 (v34): one lede revised on owner approval; zero em or en dashes; no poem text touched.
@@ -22,7 +23,7 @@ NOTE: this repo is public. Nothing private goes in this file.
 - Audit 2026-12-19 (v27): zero em or en dashes in changed html, css and json; search index valid JSON, 264 unique entries; internal collection links unchanged; no poem files touched; no new prose, existing strings moved only.
 - Analytics: GoatCounter (warriorpoet.goatcounter.com), script on every page since v26. No cookies.
 - Audio: /audio/head-and-heart.m4a (song recording, owner's permanent home for it).
-- Feed: /feed.xml (RSS 2.0, all 286 pieces, newest first). Link on Start Here, auto-discovery on the home page.
+- Feed: /feed.xml (RSS 2.0, all 287 pieces, newest first). Link on Start Here, auto-discovery on the home page.
 - Tools: tools/make-cards.py (share cards) and tools/make-feed.py (feed), both required before push.
 
 ## Doctrine (STAND-TO)
@@ -40,6 +41,7 @@ Tracked in the ZFox Decision Queue sheet. Open site items: S-10 newsletter, S-12
 S-01 to S-06 cleared 2026-12-06. S-07 cleared 2026-12-19: batch 3 and the Volume III items went in together as The Code I Left You (v31).
 
 ## Version log
+- v37 2026-12-25: Added Somebody Ought to Remember Us Like This to The Long Campaign (now 30 pieces). Share card, search, sitemap, feed, and piece counts updated.
 - v36 2026-12-25: Added Forty-Four to The Long Campaign (now 29 pieces), and Unyielding and Four Minutes Until Christmas to Her Hands Are Still Small (now 23), and You're the Strong One, Son to Under the Armor (now 15). Share cards, search, sitemap, feed, and piece counts updated.
 - v35 2026-12-25: Added Stand Down to The Long Campaign (now 28 pieces), last in reading order, with share card. Search, sitemap, feed, and piece counts updated.
 - v34 2026-12-19: The Code I Left You lede revised. "Came" in both halves, "poems" to "these" (the collection includes letters), closing line "This is the code I left you."
