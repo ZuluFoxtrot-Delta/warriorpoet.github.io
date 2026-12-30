@@ -4,12 +4,13 @@ Source of truth for site state. Claude reads this first. Update it with every pu
 NOTE: this repo is public. Nothing private goes in this file.
 
 ## Live
-- Version: v37 (built 2026-12-25)
+- Version: v38 (built 2026-12-30)
 - Hosting: GitHub Pages, this repo, branch main. Static build (Python generated). Not Astro.
 - Domain: Namecheap. Apex A to GitHub Pages, www CNAME to zulufoxtrot-delta.github.io.
 - Mail: zfox@ address via Namecheap forwarding.
 - Content: 289 poem pages (287 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
 - Audit 2026-12-07 (v26): zero hits for daughter's name or nickname in html/json/xml/md; zero em dashes in html; internal links checked.
+- Audit 2026-12-30 (v38): end line added to all 287 poem pages, the 2 redirect stubs skipped; zero em or en dashes in changed files; zero hits for daughter's name or nickname; every end line link resolves; no poem text touched.
 - Audit 2026-12-25 (v37): one new poem page with its own share card; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 287 unique entries; sitemap and feed.xml valid, feed 287 items; no other poem text touched.
 - Audit 2026-12-25 (v36): four new poem pages, each with its own share card; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 286 unique entries; sitemap and feed.xml valid, feed 286 items; no other poem text touched.
 - Audit 2026-12-25 (v35): one new poem page (Stand Down) with its own share card; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 282 unique entries; sitemap and feed.xml valid, feed 282 items; no other poem text touched.
@@ -41,6 +42,7 @@ Tracked in the ZFox Decision Queue sheet. Open site items: S-10 newsletter, S-12
 S-01 to S-06 cleared 2026-12-06. S-07 cleared 2026-12-19: batch 3 and the Volume III items went in together as The Code I Left You (v31).
 
 ## Version log
+- v38 2026-12-30: End line on every poem page, after Copy link and above Previous/Next. Points to that piece's collection and the book page. Uses the existing .after style, no CSS change. New poem pages must include it.
 - v37 2026-12-25: Added Somebody Ought to Remember Us Like This to The Long Campaign (now 30 pieces). Share card, search, sitemap, feed, and piece counts updated.
 - v36 2026-12-25: Added Forty-Four to The Long Campaign (now 29 pieces), and Unyielding and Four Minutes Until Christmas to Her Hands Are Still Small (now 23), and You're the Strong One, Son to Under the Armor (now 15). Share cards, search, sitemap, feed, and piece counts updated.
 - v35 2026-12-25: Added Stand Down to The Long Campaign (now 28 pieces), last in reading order, with share card. Search, sitemap, feed, and piece counts updated.
