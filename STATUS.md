@@ -4,12 +4,13 @@ Source of truth for site state. Claude reads this first. Update it with every pu
 NOTE: this repo is public. Nothing private goes in this file.
 
 ## Live
-- Version: v42 (built 2027-01-01)
+- Version: v43 (built 2027-01-01)
 - Hosting: GitHub Pages, this repo, branch main. Static build (Python generated). Not Astro.
 - Domain: Namecheap. Apex A to GitHub Pages, www CNAME to zulufoxtrot-delta.github.io.
 - Mail: zfox@ address via Namecheap forwarding.
-- Content: 295 poem pages (293 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
+- Content: 297 poem pages (295 pieces plus 2 redirect stubs), 21 collections, book page (The War That Made Me Home), gallery, Start Here, help page.
 - Audit 2026-12-07 (v26): zero hits for daughter's name or nickname in html/json/xml/md; zero em dashes in html; internal links checked.
+- Audit 2027-01-01 (v43): two new poem pages, each with its own share card and end line; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 295 unique entries; sitemap and feed.xml valid, feed 295 items; no other poem text touched.
 - Audit 2027-01-01 (v42): two new poem pages, each with its own share card and end line; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 293 unique entries; sitemap and feed.xml valid, feed 293 items; no other poem text touched.
 - Audit 2027-01-01 (v41): two new poem pages, each with its own share card and end line; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 291 unique entries; sitemap and feed.xml valid, feed 291 items; no other poem text touched.
 - Audit 2027-01-01 (v40): one new poem page with its own share card and end line; zero em or en dashes in changed files; zero hits for daughter's name or nickname; internal links in changed pages resolve; search.json 289 unique entries; sitemap and feed.xml valid, feed 289 items; no other poem text touched.
@@ -28,7 +29,7 @@ NOTE: this repo is public. Nothing private goes in this file.
 - Audit 2026-12-19 (v27): zero em or en dashes in changed html, css and json; search index valid JSON, 264 unique entries; internal collection links unchanged; no poem files touched; no new prose, existing strings moved only.
 - Analytics: GoatCounter (warriorpoet.goatcounter.com), script on every page since v26. No cookies.
 - Audio: /audio/head-and-heart.m4a (song recording, owner's permanent home for it).
-- Feed: /feed.xml (RSS 2.0, all 293 pieces, newest first). Link on Start Here, auto-discovery on the home page.
+- Feed: /feed.xml (RSS 2.0, all 295 pieces, newest first). Link on Start Here, auto-discovery on the home page.
 - Tools: tools/make-cards.py (share cards) and tools/make-feed.py (feed), both required before push.
 
 ## Doctrine (STAND-TO)
@@ -46,6 +47,7 @@ Tracked in the ZFox Decision Queue sheet. Open site items: S-10 newsletter, S-12
 S-01 to S-06 cleared 2026-12-06. S-07 cleared 2026-12-19: batch 3 and the Volume III items went in together as The Code I Left You (v31).
 
 ## Version log
+- v43 2027-01-01: Added Who the Hell Is Supposed to Know? and An Affection I Didn't Know I'd Miss to The Long Campaign (now 35 pieces). Share cards, search, sitemap, feed, and piece counts updated.
 - v42 2027-01-01: Added The Shit I Don't Put in the Report to The Hours After Midnight (now 9 pieces) and I've Been Meaning to Ask to The Long Campaign (now 33). Share cards, search, sitemap, feed, and piece counts updated.
 - v41 2027-01-01: Added The Mathematics of Morning to The Hours After Midnight (now 8 pieces) and When Nobody Needs Anything to The Long Campaign (now 32). Share cards, search, sitemap, feed, and piece counts updated.
 - v40 2027-01-01: Added Midnight Found Me Awake to The Hours After Midnight (now 7 pieces) and updated that collection lede to cover 2027. Share card, search, sitemap, feed, and piece counts updated.
